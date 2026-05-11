@@ -1,0 +1,13 @@
+build/
+mx.scratch
+!.settings
+.vscode/
+.settings/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+compile_commands.json
+__pycache__/
+*.pyc
